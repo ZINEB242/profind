@@ -10,16 +10,19 @@
   --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.18);
 } */
  :root {
-  --primary: #842e2d;
-  --secondary: #533de0;
+  --primary:  #842e2d;
+  /* --secondary: #533de0; */
+  --secondary:  #273745;
+  
 
   --dark: #111827;
-  --dark2: #1f2937;
+  /* --dark2: #1f2937; */
+   --dark2: #441919;
 
   --steel: #6b7280;
   --muted: #9ca3af;
 
-  --background: #f3f4f6;
+  --background: #5b6270;
   --surface: #ffffff;
 
   --accent: #14b8a6;
@@ -1254,7 +1257,9 @@ section {
 
 /* ===================== HOURS ===================== */
 #hours {
-  background: linear-gradient(135deg, var(--green), #1a4a35);
+ 
+  background: linear-gradient(135deg, #111827, #374151);
+
   position: relative;
   overflow: hidden;
 }
@@ -1288,14 +1293,11 @@ section {
   border: none;
 }
 .hrsday {
-  color: rgba(255, 255, 255, 0.78);
-  font-size: 0.9rem;
-  font-weight: 500;
+  color: #4a1818;
 }
+
 .hrstime {
-  color: #fff;
-  font-weight: 700;
-  font-size: 0.9rem;
+  color: #823d3d;
 }
 .hdot {
   width: 7px;
