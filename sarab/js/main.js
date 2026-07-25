@@ -360,9 +360,55 @@ document.addEventListener('keydown', function(e) {
 });
 
 
+// new Swiper('.tesSwiper', {
+//     slidesPerView: 1,
+//     spaceBetween: 22,
+//     loop: true,
+//     autoplay: {
+//         delay: 4000,
+//         disableOnInteraction: false
+//     },
+//     pagination: {
+//         el: '.swiper-pagination',
+//         clickable: true
+//     },
+//     breakpoints: {
+//         640: {
+//             slidesPerView: 2
+//         },
+//         1024: {
+//             slidesPerView: 3
+//         }
+//     }
+// });
+
+
+// var cH = 8,
+//     cM = 45,
+//     cS = 30;
+// setInterval(function() {
+//     cS--;
+//     if (cS < 0) {
+//         cS = 59;
+//         cM--;
+//     }
+//     if (cM < 0) {
+//         cM = 59;
+//         cH--;
+//     }
+//     if (cH < 0) {
+//         cH = 8;
+//         cM = 45;
+//         cS = 30;
+//     }
+//     document.getElementById('cdH').textContent = String(cH).padStart(2, '0');
+//     document.getElementById('cdM').textContent = String(cM).padStart(2, '0');
+//     document.getElementById('cdS').textContent = String(cS).padStart(2, '0');
+// }, 1000);
+
 new Swiper('.tesSwiper', {
     slidesPerView: 1,
-    spaceBetween: 22,
+    spaceBetween: 20,
     loop: true,
     autoplay: {
         delay: 4000,
@@ -373,39 +419,14 @@ new Swiper('.tesSwiper', {
         clickable: true
     },
     breakpoints: {
-        640: {
+        768: {
             slidesPerView: 2
         },
-        1024: {
+        992: {
             slidesPerView: 3
         }
     }
 });
-
-
-var cH = 8,
-    cM = 45,
-    cS = 30;
-setInterval(function() {
-    cS--;
-    if (cS < 0) {
-        cS = 59;
-        cM--;
-    }
-    if (cM < 0) {
-        cM = 59;
-        cH--;
-    }
-    if (cH < 0) {
-        cH = 8;
-        cM = 45;
-        cS = 30;
-    }
-    document.getElementById('cdH').textContent = String(cH).padStart(2, '0');
-    document.getElementById('cdM').textContent = String(cM).padStart(2, '0');
-    document.getElementById('cdS').textContent = String(cS).padStart(2, '0');
-}, 1000);
-
 /* â”€â”€ NEWSLETTER â”€â”€ */
 document.getElementById('nlBtn').addEventListener('click', function() {
     var email = document.getElementById('nlEmail').value;
@@ -422,6 +443,7 @@ document.getElementById('nlBtn').addEventListener('click', function() {
         }, 3000);
     }
 });
+
 
 /*  NUMBER COUNTER ANIMATION*/
 var numAnimated = false;
